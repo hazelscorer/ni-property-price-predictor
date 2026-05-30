@@ -1,0 +1,6 @@
+data/pp-complete.csv
+data/uk_property_cleaned.csv
+data/derry_property_prices.csv
+__pycache__/
+*.pyc
+.DS_Store
